@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мои заявки - Lash Studio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff5f8;
+        }
+        
+        .header {
+            background: #2c1810;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            letter-spacing: 1px;
+            font-weight: 700;
+            margin: 0;
+        }
+        
+        .menu {
+            background: #5c3d2e;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 5px;
+            background: #8b5e3c;
+            border-radius: 25px;
+            display: inline-block;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        
+        .menu a:hover {
+            background: #c4a27a;
+        }
+        
+        .content {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c1810;
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+        }
+        
+        .application-card {
+            background: #f9f0e6;
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 5px solid #8b5e3c;
+        }
+        
+        .application-date {
+            color: #8b5e3c;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        .empty-message {
+            text-align: center;
+            color: #999;
+            padding: 50px;
+        }
+        
+        button {
+            background: #8b5e3c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        button:hover {
+            background: #5c3d2e;
+        }
+        
+        footer {
+            background: #2c1810;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>📋 Мои заявки</h1>
+</div>
+
+<div class="menu">
+    <a href="index.html">🏠 Главная</a>
+    <a href="price.html">💰 Цены</a>
+    <a href="gallery.html">📸 Наши работы</a>
+    <a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="content">
+    <h1>Список заявок</h1>
+    <div id="applicationsList"></div>
+    
+    <div style="text-align: center; margin-top: 20px;">
+        <button onclick="clearAllApplications()">🗑 Очистить все заявки</button>
+        <button onclick="location.reload()">🔄 Обновить</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Lash Studio - Салон наращивания ресниц</p>
+</footer>
+
+<script>
+    function loadApplications() {
+        const applications = JSON.parse(localStorage.getItem('lash_applications') || '[]');
+        const container = document.getElementById('applicationsList');
+        
+        if (applications.length === 0) {
+            container.innerHTML = '<div class="empty-message">📭 Пока нет ни одной заявки</div>';
+            return;
+        }
+        
+        let html = '';
+        for (let i = applications.length - 1; i >= 0; i--) {
+            const app = applications[i];
+            html += `
+                <div class="application-card">
+                    <div class="application-date">🕐 ${app.created}</div>
+                    <div><strong>👤 Имя:</strong> ${app.name}</div>
+                    <div><strong>📞 Телефон:</strong> ${app.phone}</div>
+                    <div><strong>💅 Услуга:</strong> ${app.service || 'Не выбрана'}</div>
+                    <div><strong>📅 Дата:</strong> ${app.date || 'Не указана'} ${app.time ? app.time : ''}</div>
+                    <div><strong>💬 Пожелания:</strong> ${app.message || 'Нет'}</div>
+                    <button onclick="deleteApplication(${app.id})">🗑 Удалить</button>
+                </div>
+            `;
+        }
+        container.innerHTML = html;
+    }
+    
+    function deleteApplication(id) {
+        let applications = JSON.parse(localStorage.getItem('lash_applications') || '[]');
+        applications = applications.filter(app => app.id !== id);
+        localStorage.setItem('lash_applications', JSON.stringify(applications));
+        loadApplications();
+    }
+    
+    function clearAllApplications() {
+        if (confirm('Вы уверены, что хотите удалить ВСЕ заявки?')) {
+            localStorage.removeItem('lash_applications');
+            loadApplications();
+        }
+    }
+    
+    loadApplications();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Наши работы - Lash Studio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff5f8;
+        }
+        
+        .header {
+            background: #2c1810;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            letter-spacing: 1px;
+            font-weight: 700;
+            margin: 0;
+        }
+        
+        .header p {
+            font-size: 18px;
+            margin: 10px 0 0;
+            font-weight: 400;
+        }
+        
+        .menu {
+            background: #5c3d2e;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 5px;
+            background: #8b5e3c;
+            border-radius: 25px;
+            display: inline-block;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .menu a:hover {
+            background: #c4a27a;
+            transform: scale(1.05);
+        }
+        
+        .content {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c1810;
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        
+        .gallery {
+            display: flex;
+            flex-wrap: nowrap;      
+            gap: 30px;
+            justify-content: flex-start;
+            overflow-x: auto;      
+            padding-bottom: 20px;
+        }
+        
+        .work-card {
+            background: #f9f0e6;
+            border-radius: 15px;
+            width: 280px;
+            flex-shrink: 0;         
+            padding: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .work-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .work-photo {
+            background: #e8d9d0;
+            height: 250px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .work-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .work-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2c1810;
+            margin: 10px 0;
+        }
+        
+        .work-card p {
+            font-weight: 400;
+            font-size: 15px;
+            color: #666;
+        }
+        
+        
+        .gallery::-webkit-scrollbar {
+            height: 8px;
+        }
+        
+        .gallery::-webkit-scrollbar-track {
+            background: #e8d9d0;
+            border-radius: 10px;
+        }
+        
+        .gallery::-webkit-scrollbar-thumb {
+            background: #8b5e3c;
+            border-radius: 10px;
+        }
+        
+        footer {
+            background: #2c1810;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+
+<div class="menu">
+    <a href="index.html">🏠 Главная</a>
+    <a href="price.html">💰 Цены</a>
+    <a href="gallery.html">📸 Наши работы</a>
+    <a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="content">
+    <h1>Фото наших работ</h1>
+    <p style="text-align: center; margin-bottom: 20px;">→ Листайте вправо, чтобы увидеть все работы ←</p>
+    
+    <div class="gallery">
+        <!-- КЛАССИЧЕСКИЙ ОБЪЕМ -->
+        <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/736x/d6/ff/66/d6ff66a99c2aa1c1c2383ef57cabf7a7.jpg" alt="Классические ресницы">
+            </div>
+            <div class="work-title">Классический объем</div>
+            <p>Естественный и красивый взгляд</p>
+        </div>
+        
+        <!-- 3D ОБЪЕМ -->
+        <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/736x/c0/26/c7/c026c7d68dd869aef03c488faa1d6556.jpg" alt="3D объем ресниц">
+            </div>
+            <div class="work-title">3D объем</div>
+            <p>Пушистые и выразительные</p>
+        </div>
+        
+        <!-- ГОЛЛИВУДСКИЙ ОБЪЕМ -->
+        <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/736x/4d/be/4e/4dbe4ed7c7fb337171c24b570e425111.jpg" alt="Голливудский объем">
+            </div>
+            <div class="work-title">Голливудский объем</div>
+            <p>Эффект кукольных ресниц</p>
+        </div>
+        
+        <!-- ЛАМИНИРОВАНИЕ (дополнительно) -->
+        <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/736x/ce/e3/03/cee303ba19c52a8a610b30c6e6b7d710.jpg" alt="Ламинирование">
+            </div>
+            <div class="work-title">Ламинирование</div>
+            
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>Lash Studio - Наращивание ресниц</p>
+</footer>
+
+</body>
+</html>

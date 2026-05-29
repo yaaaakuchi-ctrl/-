@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты - Lash Studio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff5f8;
+        }
+        
+        .header {
+            background: #2c1810;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            letter-spacing: 1px;
+            font-weight: 700;
+            margin: 0;
+        }
+        
+        .header p {
+            font-size: 18px;
+            margin: 10px 0 0;
+            font-weight: 400;
+        }
+        
+        .menu {
+            background: #5c3d2e;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 5px;
+            background: #8b5e3c;
+            border-radius: 25px;
+            display: inline-block;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .menu a:hover {
+            background: #c4a27a;
+            transform: scale(1.05);
+        }
+        
+        .content {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c1810;
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c1810;
+            font-size: 28px;
+            font-weight: 600;
+            margin-top: 0;
+        }
+        
+        .map-placeholder {
+            background: #e8d9d0;
+            padding: 60px;
+            text-align: center;
+            border-radius: 15px;
+            margin: 20px 0;
+            font-weight: 500;
+            color: #5c3d2e;
+        }
+        
+        .contact-block {
+            background: #f9f0e6;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        
+        .contact-item {
+            padding: 10px;
+            font-size: 18px;
+            border-bottom: 1px solid #e0d0c0;
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #e0d0c0;
+            border-radius: 10px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #8b5e3c;
+        }
+        
+        button {
+            background: #8b5e3c;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        button:hover {
+            background: #5c3d2e;
+            transform: scale(1.02);
+        }
+        
+        footer {
+            background: #2c1810;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+        
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            text-align: center;
+            display: none;
+        }
+        
+        /* Кнопка просмотра заявок */
+        .view-applications {
+            background: #5c3d2e;
+            margin-top: 10px;
+        }
+        
+        .view-applications:hover {
+            background: #2c1810;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+        <p>Запишитесь на процедуру прямо сейчас!</p>
+</div>
+
+<div class="menu">
+    <a href="index.html">🏠 Главная</a>
+    <a href="price.html">💰 Цены</a>
+    <a href="gallery.html">📸 Наши работы</a>
+    <a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="content">
+    <h1>Как нас найти?</h1>
+    
+    <div class="map-placeholder">
+                <strong>г. Москва, ул. Авангардная, д. 7</strong><br>
+        ТЦ "КипФин", 2 этаж, кабинет 202     </div>
+    
+    <div class="contact-block">
+        <h2>📱 Контакты</h2>
+        <div class="contact-item">📞 Телефон: +7 (910) 483-67-87</div>
+        <div class="contact-item">💬 WhatsApp: +7 (910) 483-67-87</div>
+        <div class="contact-item">📧 Email: lash.studio@mail.ru</div>
+        <div class="contact-item">📷 Instagram: @lash_studio</div>
+    </div>
+    
+    <div class="contact-block">
+        <h2>📝 Онлайн-запись</h2>
+        <form id="appointmentForm">
+            <input type="text" id="userName" placeholder="Ваше имя" required>
+            <input type="tel" id="userPhone" placeholder="Номер телефона" required>
+            <select id="userService">
+                <option value="">Выберите услугу</option>
+                <option>Классическое наращивание (2D)</option>
+                <option>Объемное наращивание (3D)</option>
+                <option>Голливудский объем (5D)</option>
+                <option>Ламинирование ресниц</option>
+                <option>Коррекция</option>
+                <option>Снятие ресниц</option>
+            </select>
+            <input type="date" id="userDate">
+            <input type="time" id="userTime">
+            <textarea id="userMessage" rows="3" placeholder="Дополнительные пожелания..."></textarea>
+            <button type="submit">✏️ Отправить заявку</button>
+        </form>
+        <div id="successMessage" class="success-message">✅ Заявка отправлена! Мы свяжемся с вами в ближайшее время 🎀</div>
+    </div>
+    
+    <!-- Кнопка для просмотра заявок (только для администратора) -->
+    <button id="viewBtn" class="view-applications" style="display: none;">📋 Посмотреть заявки</button>
+    <div id="applicationsList" style="margin-top: 20px; display: none;"></div>
+</div>
+
+<footer>
+    <p>Lash Studio - Салон наращивания ресниц | Ждем вас! 💕</p>
+</footer>
+
+<script>
+    
+    const form = document.getElementById('appointmentForm');
+    const successDiv = document.getElementById('successMessage');
+    
+    
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        
+                const name = document.getElementById('userName').value;
+        const phone = document.getElementById('userPhone').value;
+        const service = document.getElementById('userService').value;
+        const date = document.getElementById('userDate').value;
+        const time = document.getElementById('userTime').value;
+        const message = document.getElementById('userMessage').value;
+        
+            let applications = JSON.parse(localStorage.getItem('lash_applications') || '[]');
+        
+                applications.push({
+            id: Date.now(),
+            created: new Date().toLocaleString(),
+            name: name,
+            phone: phone,
+            service: service,
+            date: date,
+            time: time,
+            message: message
+        });
+        
+        
+        localStorage.setItem('lash_applications', JSON.stringify(applications));
+        
+                successDiv.style.display = 'block';
+        
+                form.reset();
+        
+                setTimeout(() => {
+            successDiv.style.display = 'none';
+        }, 3000);
+    });
+    
+    let clickCount = 0;
+    const secretTitle = document.querySelector('.contact-block h2');
+    const viewBtn = document.getElementById('viewBtn');
+    const applicationsList = document.getElementById('applicationsList');
+    
+    if (secretTitle) {
+        secretTitle.addEventListener('click', function() {
+            clickCount++;
+            if (clickCount >= 5) {
+                viewBtn.style.display = 'block';
+                clickCount = 0;
+            }
+        });
+    }
+    
+        viewBtn.addEventListener('click', function() {
+        const applications = JSON.parse(localStorage.getItem('lash_applications') || '[]');
+        
+        if (applications.length === 0) {
+            applicationsList.innerHTML = '<p style="text-align: center; color: #999;">Пока нет заявок</p>';
+            applicationsList.style.display = 'block';
+            return;
+        }
+        
+        let html = '<div style="background: #f9f0e6; border-radius: 15px; padding: 15px;">';
+        html += '<h3 style="margin-top: 0;">📋 Список заявок</h3>';
+        
+        for (let i = applications.length - 1; i >= 0; i--) {
+            const app = applications[i];
+            html += `
+                <div style="border-bottom: 1px solid #e0d0c0; padding: 10px; margin-bottom: 10px;">
+                    <strong>${app.created}</strong><br>
+                    👤 ${app.name}<br>
+                    📞 ${app.phone}<br>
+                    💅 ${app.service || 'Не выбрана'}<br>
+                    📅 ${app.date || 'Не указана'} ${app.time ? app.time : ''}<br>
+                    💬 ${app.message || 'Нет пожеланий'}<br>
+                    <button onclick="deleteApplication(${app.id})" style="background: #8b5e3c; padding: 5px 15px; font-size: 12px; width: auto; margin-top: 5px;">🗑 Удалить</button>
+                </div>
+            `;
+        }
+        
+        html += '</div>';
+        applicationsList.innerHTML = html;
+        applicationsList.style.display = 'block';
+    });
+    
+        function deleteApplication(id) {
+        let applications = JSON.parse(localStorage.getItem('lash_applications') || '[]');
+        applications = applications.filter(app => app.id !== id);
+        localStorage.setItem('lash_applications', JSON.stringify(applications));
+        viewBtn.click(); 
+    }
+</script>
+
+</body>
+</html>

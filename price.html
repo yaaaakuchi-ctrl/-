@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Цены - Lash Studio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff5f8;
+        }
+        
+        .header {
+            background: #2c1810;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            letter-spacing: 1px;
+            font-weight: 700;
+            margin: 0;
+        }
+        
+        .header p {
+            font-size: 18px;
+            margin: 10px 0 0;
+            font-weight: 400;
+        }
+        
+        .menu {
+            background: #5c3d2e;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 5px;
+            background: #8b5e3c;
+            border-radius: 25px;
+            display: inline-block;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .menu a:hover {
+            background: #c4a27a;
+            transform: scale(1.05);
+        }
+        
+        .content {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c1810;
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+        
+        .service {
+            border-bottom: 2px solid #f0e4d8;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .service-name {
+            font-weight: 600;
+            font-size: 18px;
+            color: #2c1810;
+        }
+        
+        .service-price {
+            font-weight: 700;
+            font-size: 24px;
+            color: #8b5e3c;
+        }
+        
+        .note {
+            background: #f9f0e6;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .note h3 {
+            font-weight: 700;
+            font-size: 22px;
+            color: #2c1810;
+        }
+        
+        button {
+            background: #8b5e3c;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        button:hover {
+            background: #5c3d2e;
+            transform: scale(1.02);
+        }
+        
+        footer {
+            background: #2c1810;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+
+<div class="menu">
+    <a href="index.html">🏠 Главная</a>
+    <a href="price.html">💰 Цены</a>
+    <a href="gallery.html">📸 Наши работы</a>
+    <a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="content">
+    <h1>Прайс-лист</h1>
+    
+    <div class="service">
+        <span class="service-name">Классическое наращивание (2D)</span>
+        <span class="service-price">2500 ₽</span>
+    </div>
+    
+    <div class="service">
+        <span class="service-name">Объемное наращивание (3D)</span>
+        <span class="service-price">3500 ₽</span>
+    </div>
+    
+    <div class="service">
+        <span class="service-name">Голливудский объем (5D)</span>
+        <span class="service-price">4500 ₽</span>
+    </div>
+    
+    <div class="service">
+        <span class="service-name">Ламинирование ресниц</span>
+        <span class="service-price">3000 ₽</span>
+    </div>
+    
+    <div class="service">
+        <span class="service-name">Коррекция (до 2х недель)</span>
+        <span class="service-price">1500 ₽</span>
+    </div>
+    
+    <div class="service">
+        <span class="service-name">Снятие ресниц</span>
+        <span class="service-price">бесплатно</span>
+    </div>
+    
+    <div class="note">
+        <h3> Акция!</h3>
+        <p>При первом посещении - скидка 15%<br>
+        При записи на коррекцию в день наращивания - скидка 10%</p>
+        <button onclick="location.href='contacts.html'">📅 Записаться сейчас</button>
+    </div>
+</div>
+
+<footer>
+    <p>Lash Studio - Наращивание ресниц</p>
+</footer>
+
+</body>
+</html>
